@@ -1,0 +1,3 @@
+<resources>
+    <string name="service_desc">Blurs selected messages or the whole screen so people next to you cannot read it. Tap a blurred area to peek. Text is processed on-device only and never stored or sent.</string>
+</resources>
